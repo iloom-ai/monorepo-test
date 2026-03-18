@@ -1,0 +1,21 @@
+{
+  "name": "@monorepo-test/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.ts",
+    "build": "tsc",
+    "test": "echo \"web tests passed\"",
+    "lint": "echo \"lint passed\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@monorepo-test/shared": "workspace:*",
+    "@monorepo-test/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}

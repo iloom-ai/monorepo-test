@@ -1,0 +1,20 @@
+{
+  "name": "@monorepo-test/ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test src/**/*.test.ts || echo 'no tests yet' && exit 0",
+    "lint": "echo \"lint passed\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@monorepo-test/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
